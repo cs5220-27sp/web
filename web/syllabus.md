@@ -27,9 +27,9 @@ Office hours:
 {% endfor %}
 
 {% for ta in site.data.logistics.staff %}
-TA: {% if ta.url %}[{{ ta.name }}]({{ ta.url }}){% else %}{{ ta.name }}{% endif %}  
-Email: <{{ ta.email }}>  
-Office hours: 
+{{ ta.role | default: "TA" }}: {% if ta.url %}[{{ ta.name }}]({{ ta.url }}){% else %}{{ ta.name }}{% endif %}  
+{% if ta.email %}Email: <{{ ta.email }}>  
+{% endif %}{% if ta.oh %}Office hours: 
 {% for oh in ta.oh -%}
   {%- if oh.url -%}
     [{{ oh.when }}]({{ oh.url }})
@@ -38,7 +38,7 @@ Office hours:
   {%- endif -%}
   {%- if oh.where -%}, {{ oh.where }}{%- endif -%}
   {%- unless forloop.last %}; {%endunless %}
-{% endfor %}
+{% endfor %}{% endif %}
 
 {% endfor %}
 
@@ -165,7 +165,7 @@ The late policy and slip days **do not apply** to **in-class quizzes**, the **Fi
 
 ### Extension Policy
 
-You will have two weeks to complete each coding assignment and more than a month to complete the final project. **Extensions will NOT be granted** for reasons such as midterms, conference or journal paper deadlines, conference travel, similar professional obligations, or minor illness. You should plan accordingly and use slip days when necessary. Emails requesting extensions for these or similar reasons will be ignored.
+You will have two weeks to complete each coding assignment and more than a month to complete the final project. **NO extensions will be granted** for reasons such as midterms, conference or journal paper deadlines, conference travel, similar professional obligations, or minor illness. You should plan accordingly and use slip days when necessary. Emails requesting extensions for these or similar reasons will be ignored.
 
 If you need additional accommodation, you must request it in writing and in advance, including a clear rationale and a concrete plan for when you will be able to submit the work. Granting additional accommodation is not guaranteed.
 
@@ -245,7 +245,7 @@ Generative AI tools (e.g., ChatGPT, GitHub Copilot) may be used **selectively an
 
 The machines on which assignment performance is graded are **NERSC Perlmutter** and the **Delta system at NCSA**; the assignment handout states which machine to use. Use of these systems is **strictly limited to work for this course**. Any use for other courses, personal projects, or unrelated research constitutes a **violation of the Cornell Academic Integrity Policy** and will be addressed accordingly.
 
-Be aware that Perlmutter may be unavailable for **24–48 hours every 2–3 weeks** due to planned maintenance. You must plan accordingly and **not wait until the last minute** to start your homework. **Extensions will NOT be granted for planned outages.** You are expected to regularly check the machine status and outage schedule (see link on the course site).
+Be aware that Perlmutter may be unavailable for **24–48 hours every 2–3 weeks** due to planned maintenance. You must plan accordingly and **not wait until the last minute** to start your homework. **NO extensions will be granted for planned outages.** You are expected to regularly check the machine status and outage schedule (see link on the course site).
 
 For **unplanned outages**, the course staff will consider extensions based on  
 (a) **when** the outage occurs and  
@@ -276,7 +276,7 @@ Helpful resources include:
 
 ### Academic Integrity
 
-Academic integrity is expected from everyone. Coursework is stressful,
+Everyone is expected to uphold academic integrity. Coursework is stressful,
 and you may feel pressure from it or from other factors,
 but that is no reason for dishonesty!  If you feel you can't complete
 the work on the own, come talk to the professor, the TA, or your advisor,

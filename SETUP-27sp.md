@@ -23,7 +23,8 @@ everything below is settled.
 ## Still to decide or fill in
 
 - [ ] Lecture room (`web/_data/logistics.yml`); the roster does not list one yet.
-- [ ] TAs and office hours (`web/_data/logistics.yml`; 2026 staff are commented out).
+- [ ] TA emails, links and office hours (`web/_data/logistics.yml`); names are in, and the
+      2026 staff are commented out below them.
 - [ ] Instructor office hours (still the 2026 slot, Tu 4:00-5:00).
 - [ ] Ed Discussion and Canvas links are removed everywhere for now. Set `discussion:` and
       `canvas:` in `web/_data/logistics.yml` to bring them back in the navbar and header.

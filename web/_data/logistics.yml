@@ -17,8 +17,18 @@ prof:
   oh:
     - when: "Tu 4:00-5:00 437 Gates Hall"
 
-# TODO 27sp: add Spring 2027 staff. The Spring 2026 staff are kept below for reference.
-staff: []
+# Spring 2027 staff. "role" defaults to TA. Add "url", "email" and "oh" (see the commented
+# Spring 2026 entries below for the format) when they are known; missing fields are not shown.
+staff:
+  -
+    name: Irene Simó Muñoz
+    role: Grad TA
+  -
+    name: Arman Margarian
+  -
+    name: Jefferson Zhou
+  -
+    name: Zenchang Sun
 #   -
 #     name: Julian Bellavita
 #     url: https://hooninator.github.io/website.github.io/
