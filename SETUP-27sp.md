@@ -31,6 +31,8 @@ everything below is settled.
       programming assignment") is left off the syllabus for now.
 - [ ] The Programming Assignments, In-Class Quizzes and Final Project sections of the syllabus
       are commented out for now (`web/syllabus.md`).
+- [ ] The Assignments page is hidden for now: removed from the navbar (`web/_data/navpages.yml`)
+      and excluded from the build (`web/_config.yml`).
 - [ ] Grading weights are left off the syllabus for now (emailed syllabi: 60% assignments,
       18% quizzes, 20% project, 2% evaluations, separate curves).
 - [ ] Assignment and quiz dates (`web/_data/hw.yml`, and `hw:` notes in `lectures.yml`).
