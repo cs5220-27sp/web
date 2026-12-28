@@ -35,7 +35,7 @@ Note that you will work individually for this assignment. 
 ## Getting Set Up
 
 
-The [starter code is available in the course Github repo](https://github.com/cs5220-27sp/hw3/tree/master) and should work out of the box. To get started, we recommend you log in to Perlmutter and download the first part of the assignment. This will look something like the following:
+The [starter code is available in the course Github repo](https://github.com/cs5220-27sp/hw-particles-mpi/tree/master) and should work out of the box. To get started, we recommend you log in to Perlmutter and download the first part of the assignment. This will look something like the following:
 ```
 student@local:~> ssh perlmutter-p1.nersc.gov
 

@@ -6,12 +6,12 @@
 #   HW4 04-08 -> 04-22 | HW5 04-22 -> 05-06
 # Replace "TBD" with a date (YYYY-MM-DD) and add "file: hwN.html" when a
 # write-up is ready. The Spring 2026 write-ups are still in web/hw/ for reuse:
-#   2026 hw1.md (matmul)        -> 2027 HW1
-#   2026 hw3.md (MPI particles) -> 2027 HW2
-#   2026 hw5.md (CUDA SpMM)     -> 2027 HW3
-#   2026 HW6 (NVSHMEM)          -> 2027 HW4
-#   2026 hw4.md (Cerebras)      -> 2027 HW5
-#   2026 hw0.md (Hello, Perlmutter) and hw2.md (OpenMP) have no 2027 counterpart in the syllabus.
+#   2026 hw1.md (matmul)        -> 2027 HW1   starter repo: hw-matmul-serial
+#   2026 hw3.md (MPI particles) -> 2027 HW2   starter repo: hw-particles-mpi
+#   2026 hw5.md (CUDA SpMM)     -> 2027 HW3   starter repo: hw-spmm-cuda
+#   2026 HW6 (NVSHMEM)          -> 2027 HW4   no starter repo yet
+#   2026 hw4.md (Cerebras)      -> 2027 HW5   starter repo: hw-matmul-cerebras (staff version: hw-matmul-cerebras-dev)
+#   2026 hw0.md (Hello, Perlmutter) and hw2.md (OpenMP, repo hw-particles-openmp) have no 2027 counterpart in the syllabus.
 -
   desc: "HW1: Serial Performance Tuning and Performance Modeling"
   due: TBD

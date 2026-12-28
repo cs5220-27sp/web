@@ -37,7 +37,9 @@ everything below is settled.
 - [ ] Assignment write-ups in `web/hw/` are the 2026 versions (2026 dates, old numbering,
       Perlmutter only). They are not linked from the Assignments page. See the mapping in
       `web/_data/hw.yml`. Whether "Hello, Perlmutter" (2026 HW0) stays is open.
-- [ ] Starter-code repos (`hw1` ... `hw5`) do not exist in `cs5220-27sp` yet; links in the
-      2026 write-ups already point there.
+- [ ] Starter-code repos in `cs5220-27sp` are private copies of the 2026 ones, named by content:
+      `hw-matmul-serial`, `hw-particles-openmp`, `hw-particles-mpi`, `hw-matmul-cerebras`,
+      `hw-matmul-cerebras-dev` (staff version), `hw-spmm-cuda`. They still hold the 2026 code;
+      there is no NVSHMEM starter repo yet.
 - [ ] `web/Rakefile` deploys to `gg434@cslinux.cs.cornell.edu:/courses/cs5220/2027sp`; confirm
       that directory exists before `rake deploy`.
