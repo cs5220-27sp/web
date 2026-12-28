@@ -29,6 +29,8 @@ everything below is settled.
       `canvas:` in `web/_data/logistics.yml` to bring them back in the navbar and header.
 - [ ] The OpenMP note from the CS 4XXX syllabus ("covered in lecture and examinable, no
       programming assignment") is left off the syllabus for now.
+- [ ] The Programming Assignments, In-Class Quizzes and Final Project sections of the syllabus
+      are commented out for now (`web/syllabus.md`).
 - [ ] Grading weights are left off the syllabus for now (emailed syllabi: 60% assignments,
       18% quizzes, 20% project, 2% evaluations, separate curves).
 - [ ] Assignment and quiz dates (`web/_data/hw.yml`, and `hw:` notes in `lectures.yml`).

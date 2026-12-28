@@ -95,6 +95,9 @@ By the end of the course, students will be able to:
 
 The course meets twice weekly for 75 minutes. Attendance is not mandatory but is strongly encouraged; slides are posted before class and updated afterward as needed. There is no textbook.
 
+<!-- Hidden for now (Programming Assignments, In-Class Quizzes, Final Project).
+     Remove this comment wrapper to show the three sections again.
+
 ### Programming Assignments
 
 Five programming assignments are released over the course of the semester. Each requires students to parallelize and tune real code, run performance experiments on NERSC Perlmutter or the Delta system at NCSA, and write a short report analyzing the results.
@@ -131,6 +134,8 @@ Project milestones:
 Every project must include an implementation, a performance evaluation on Perlmutter, Delta, or comparable hardware, and a written report describing the design and the measured results.
 
 The final project requirements are identical for CS 4230 and CS 5220. Projects are proposed, carried out, and graded to the same standard in both courses, and students from the two courses may form joint project groups.
+
+-->
 
 ### Course Technology
 
