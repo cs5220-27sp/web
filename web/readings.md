@@ -11,7 +11,7 @@ This page is a living document. If you know of good sources I have missed, pleas
 
 ## Recommended Texts
 
-There is no required textbook for the course, and I will teach primarily from my own notes and slide decks, as well as from papers. Nonetheless, it is helpful to have one or two references.
+There is no required textbook for the course, and I will teach primarily from my own notes and slide decks, as well as from papers. Even so, it is helpful to have one or two references.
 
 ### Recommendation
 
@@ -45,10 +45,10 @@ The closest course to CS 5220, aside from previous offerings of the class, is Ji
   This covers many things from our class (plus some others) in about
   two weeks.
 - Alan Edelman at MIT teaches a different parallel programming course,
-  with the most recent iterations based on [Julia][julia].  Materials
+  with the most recent iterations based on [Julia][julia].  The materials
   are [available here on MIT OpenCourseWare][mit-ocw-julia]].
 - Georgia Tech has two HPC courses; CSE 6220 and [CSE 6230][cse6230].
-  Without exploring in detail, I think we're closer to the latter.
+  From a quick look, I think we're closer to the latter.
 - Randy Leveque at UW has also been experimenting with a flipped
   classroom for their intro HPC class, [AM583][am583]. You may also
   be interested in the [MOOC version][am583-mooc].
@@ -119,7 +119,7 @@ As an aside, BitBucket is probably the primary competitor to GitHub. I recommend
 
 ## C Background
 
-You *will* need prior programming experience in a C family language (Java, C, C++, or C#), but this does not mean you must have programmed in C before. We will use C as the common language for most of the class, so if you are not already familiar with it, it is a good idea to do some reading.
+You *will* need prior programming experience in a C family language (Java, C, C++, or C#), but this does not mean you must have programmed in C before. The class will use C as the common language for most of the class, so if you are not already familiar with it, it is a good idea to do some reading.
 
 ### Reference
 
@@ -132,7 +132,7 @@ the language and an example of how to write an effective manual.
 - The [C intro from CAC][c-cac] is not a bad place to get started
   learning about C.  In particular, check out their
   [references page][cref-cac].
-- Materials from an MIT course on [Practical Programming in C][mit-ocw-c]
+- The materials from an MIT course on [Practical Programming in C][mit-ocw-c]
   also look pretty good.
 - Cornell offers courses in C (CS 2022) and C++ (CS 2024).
 
@@ -141,14 +141,14 @@ the language and an example of how to write an effective manual.
 [cref-cac]: https://cvw.cac.cornell.edu/main/reference
 [mit-ocw-c]: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-087-practical-programming-in-c-january-iap-2010/lecture-notes/
 
-Specifically, you should review the lessons on the Unix shell and Git early, and the lesson on Automation and Make soon after. Later in the class, you may want to look at the lesson on Programming with Python.
+In particular, you should review the lessons on the Unix shell and Git early, and the lesson on Automation and Make soon after. Later in the class, you may want to look at the lesson on Programming with Python.
 
 ## C++ Background
 
 C++ is a *different language* from modern C. It is a much
 bigger language, partly because it provides more abstractions (and
 more safe abstractions), making it a nice choice for large-scale
-software development in particular.  At the same time, the language
+software development in particular.  Yet the language
 design is very wedded to maintaining C levels of performance -- the
 C++ philosophy is to avoid paying extra costs for abstractions if
 possible (and particularly for abstractions that you are not using).
@@ -165,7 +165,7 @@ possible (and particularly for abstractions that you are not using).
 
 ### Other References
 
-- Stroustrop's [A Tour of C++][tourcpp] is a good overview if
+- [A Tour of C++][tourcpp] by Stroustrop is a good overview if
   you already are a confident programmer (and an excellent one if you
   already know some C++ programming)
 - For the same audience, [Professional C++](gregoire)
@@ -199,7 +199,7 @@ this course.
   to the SciPy ecosystem.
 - [Dive Into Python][divepy] is a nice introduction to Python for
   experienced programmers coming from other languages.
-- My personal favorite Python text is probably
+- A personal favorite Python text of mine is probably
   [Python Essential Reference][beazley]
   by David Beazley.
 - I believe CS 1110 at Cornell has used [Think Python][thinkpy]
