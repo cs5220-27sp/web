@@ -13,17 +13,16 @@ The goal of this homework is to get you up and running on Perlmutter.
 
 Please create an account on [NERSC Perlmutter][nersc] on 2026-01-21 (you cannot do this before that date). It usually takes **2 to 5 business days** to be vetted and approved, so apply as soon as possible, as extensions will not be granted if you delay your application. 
 
-Please see [Ed][ed] for the information needed to create an account. For privacy reasons, this data will not be posted on the public website; apologies for the extra step.
+Please see Ed for the information needed to create an account. For privacy reasons, this data will not be posted on the public website; apologies for the extra step.
 
 <!-- PI: Giulia Guidi
 Repository: m4341
 Reason or justification: CS 5220 -->
 
-["Hello, Perlmutter"][hw0] is quick but requires Perlmutter access. Please see the [syllabus](https://www.cs.cornell.edu/courses/cs5220/2026sp/syllabus.html) for the late enrollment policy.
+["Hello, Perlmutter"][hw0] is quick but requires Perlmutter access. Please see the [syllabus](https://www.cs.cornell.edu/courses/cs5220/2027sp/syllabus.html) for the late enrollment policy.
 
 [nersc]: https://iris.nersc.gov/add-user
-[ed]: https://edstem.org/us/courses/92417/discussion
-[hw0]: https://www.cs.cornell.edu/courses/cs5220/2026sp/hw/hw0.html
+[hw0]: https://www.cs.cornell.edu/courses/cs5220/2027sp/hw/hw0.html
 
 ## Logging into Perlmutter
 
@@ -84,14 +83,14 @@ One final note -- when compiling code, it is generally recommended to use the lo
 
 [jobs]: https://docs.nersc.gov/jobs/
 [monitor]: https://docs.nersc.gov/jobs/monitoring/
-[hello-submit]: https://github.com/cs5220-26sp/demos/blob/master/hello-mpi/hello-submit.sh
-[demos]: https://github.com/cs5220-26sp/demos
+[hello-submit]: https://github.com/cs5220-27sp/demos/blob/master/hello-mpi/hello-submit.sh
+[demos]: https://github.com/cs5220-27sp/demos
 
 ## Your tasks (due 2026-01-29):
 
 - Create a NERSC account. It usually takes 2 to 5 business days to be vetted and approved, so do this right away.
 - Run the MPI ping-pong example from the [demos][demos] repo (to be released on 2026-01-20) subdirectory and submit
-  your timings from on Perlmutter on [Canvas](https://canvas.cornell.edu/courses/85162). 
+  your timings from on Perlmutter on Canvas. 
 
 ### Ping-Pong Example
 
@@ -117,11 +116,11 @@ To submit a job that will run the program, run `sbatch ping-submit.sh`. To check
 Once your job has run, you can plot the results by first loading the `python` module via `module load python`, then running `python3 ping-plotter.py perlmutter`.
 This will create a plot named `perlmutter.svg`.
 
-To complete this assignment, you should submit a `.gz` file on [Canvas](https://canvas.cornell.edu/courses/85162) containing the following
+To complete this assignment, you should submit a `.gz` file on Canvas containing the following
 
 - `perlmutter.txt` -- produced by `ping-submit.sh`
 - `perlmutter.svg` -- produced by `ping-plotter.py`
 
 
 
-[demos]: https://github.com/cs5220-26sp/demos
+[demos]: https://github.com/cs5220-27sp/demos

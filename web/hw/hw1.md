@@ -35,11 +35,11 @@ Final submission: February 12th, 11:59 PM
 
 ## Getting Started with Perlmutter
 
-Please read through the Perlmutter tutorial, available on the [demos repo](https://github.com/cs5220-26sp/demos).
+Please read through the Perlmutter tutorial, available on the [demos repo](https://github.com/cs5220-27sp/demos).
 
 ## Getting Set Up
 
-The starter code is available [on Github](https://github.com/cs5220-26sp/hw1/tree/main) and should work out of the box.
+The starter code is available [on Github](https://github.com/cs5220-27sp/hw1/tree/main) and should work out of the box.
 
 To use SSH to connect to GitHub, [follow these instructions](https://help.github.com/en/github/using-git/which-remote-url-should-i-use#cloning-with-ssh-urls).
 

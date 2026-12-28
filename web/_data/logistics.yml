@@ -1,8 +1,12 @@
-semester: Spring 2026
-discussion: https://edstem.org/us/courses/92417/discussion
-github: https://www.github.com/cs5220-26sp/
-location: Kimball Hall B11
-time: TR 1:25-2:40
+semester: Spring 2027
+# Ed Discussion and Canvas links are off for now. Set these two keys to the Spring 2027
+# course links and they reappear in the navbar and the home page header.
+# discussion: https://edstem.org/us/courses/XXXXX/discussion
+# canvas: https://canvas.cornell.edu/courses/XXXXX
+credits: "CS 5220: 4 credits; CS 4230: 3 credits"  # from the SP27 class roster
+github: https://www.github.com/cs5220-27sp/
+location: TBA  # not yet listed on the SP27 class roster (2026: Kimball Hall B11)
+time: TR 10:10-11:25  # from the SP27 class roster
 
 prof:
   name: Giulia Guidi
@@ -13,20 +17,21 @@ prof:
   oh:
     - when: "Tu 4:00-5:00 437 Gates Hall"
 
-staff:
-  -
-    name: Julian Bellavita
-    url: https://hooninator.github.io/website.github.io/
-    email: jbellavita@cs.cornell.edu
-    oh:
-      - when: "Th 3:00-4:00 302 Gates Hall"
-  -
-    name: Giridhar Balachandran
-    email: gb555@cornell.edu
-    oh:
-      - when: "We 1:30-2:30 302 Gates Hall"
-  -
-    name: Anish Bhupalam
-    email: ab2352@cornell.edu
-    oh: 
-      - when: "Th 5:00-6:00 576 Rhodes Hall"
+# TODO 27sp: add Spring 2027 staff. The Spring 2026 staff are kept below for reference.
+staff: []
+#   -
+#     name: Julian Bellavita
+#     url: https://hooninator.github.io/website.github.io/
+#     email: jbellavita@cs.cornell.edu
+#     oh:
+#       - when: "Th 3:00-4:00 302 Gates Hall"
+#   -
+#     name: Giridhar Balachandran
+#     email: gb555@cornell.edu
+#     oh:
+#       - when: "We 1:30-2:30 302 Gates Hall"
+#   -
+#     name: Anish Bhupalam
+#     email: ab2352@cornell.edu
+#     oh: 
+#       - when: "Th 5:00-6:00 576 Rhodes Hall"

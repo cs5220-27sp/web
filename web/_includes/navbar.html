@@ -10,7 +10,7 @@
       {% if page.url == "/index.html" %}
       {% assign active = "active" %}
       {% endif %}      
-      <a class="navbar-brand {{ active }}" href="{{ site.baseurl }}">CS 5220</a>
+      <a class="navbar-brand {{ active }}" href="{{ site.baseurl }}">CS 5220 / CS 4230</a>
     </div>
     <div id="navbar" class="navbar-collapse collapse">
       <ul class="nav navbar-nav">
@@ -24,8 +24,8 @@
         {{ link.name }}</a>
         </li>
         {% endfor %}
-        <li><a href="https://canvas.cornell.edu/courses/85162/">Canvas</a></li>
-        <li><a href="{{ site.data.logistics.discussion }}">Ed Discussion</a></li>
+        {% if site.data.logistics.canvas %}<li><a href="{{ site.data.logistics.canvas }}">Canvas</a></li>{% endif %}
+        {% if site.data.logistics.discussion %}<li><a href="{{ site.data.logistics.discussion }}">Ed Discussion</a></li>{% endif %}
         <li><a href="{{ site.data.logistics.github }}">GitHub</a></li>
       </ul>
     </div><!--/.nav-collapse -->

@@ -1,178 +1,155 @@
+# TENTATIVE Spring 2027 schedule.
+# Dates follow the Cornell 2026-27 academic calendar (instruction begins 2027-01-25,
+# February break 02-13..02-16, spring break 03-27..04-04, last day 05-11).
+# Topics are the Spring 2026 sequence mapped in order onto the 2027 TR slots;
+# 2026 guest speakers and the one canceled class are left as TBD.
+# NOTE: the SP27 syllabus orders the assignments MPI -> CUDA -> NVSHMEM -> Cerebras (HW5,
+# CS 5220 only) and has no OpenMP assignment, so the topic order below may need reshuffling.
+# In-class quiz dates (6 for CS 5220, 4 for CS 4230) are not scheduled yet; add them with "hw: Quiz N".
+#
 # ==================
 # Week 1
 #
 -
-  date: 2026-01-20
+  date: 2027-01-26
   info: Introduction and Performance Basics
-  # slides: 01-intro
 -
-  date: 2026-01-22
+  date: 2027-01-28
   info: Single Processor Architecture and Optimization Basics (Part 1)
-  # slides: 02-perf-basics
-  # notes: 01-perf-basics.html
 #
 # ==================
 # Week 2
 #
 -
-  date: 2026-01-27
+  date: 2027-02-02
   info: Single Processor Architecture and Optimization Basics (Part 2)
-  # slides: 03-single-core
 -
-  date: 2026-01-29
-  info: Performance Modeling and Roofline Model 
-  # slides: 04-basic-opt
-  hw: HW0 due
+  date: 2027-02-04
+  info: Performance Modeling and Roofline Model
 #
 # ==================
 # Week 3
 #
 -
-  date: 2026-02-03
-  info: Sources of Parallelism and Locality (Part 1) 
-  # slides: 04-basic-opt
+  date: 2027-02-09
+  info: Sources of Parallelism and Locality (Part 1)
 -
-  date: 2026-02-05
+  date: 2027-02-11
   info: Sources of Parallelism and Locality (Part 2)
-  # slides: 05-parallel-models
 #
 # ==================
 # Week 4
 #
 -
-  date: 2026-02-10
-  info: Shared Memory Programming (Part 1)
-  # slides: 06-simulations1
+  date: 2027-02-16
+  break: February Break
 -
-  date: 2026-02-12
-  info: Shared Memory Programming (Part 2)
-  # slides: 07-simulations2
-  hw: HW1 due
+  date: 2027-02-18
+  info: Shared Memory Programming (Part 1)
 #
 # ==================
 # Week 5
 #
 -
-  date: 2026-02-17
-  break: February Break
+  date: 2027-02-23
+  info: Shared Memory Programming (Part 2)
 -
-  date: 2026-02-19
+  date: 2027-02-25
   info: Shared Memory Programming (Part 3)
-  # slides: 09-mpi
 #
 # ==================
 # Week 6
 #
 -
-  date: 2026-02-24
+  date: 2027-03-02
   info: Distributed Memory Programming (Part 1)
-  # slides: 10-openmp
 -
-  date: 2026-02-26
+  date: 2027-03-04
   info: Distributed Memory Programming (Part 2)
-  # slides: 11-openmp
-  hw: HW2 due
 #
 # ==================
 # Week 7
 #
 -
-  date: 2026-03-03
+  date: 2027-03-09
   info: Dense Linear Algebra (Part 1)
-  # travel: SIAM PP
-  # slides: 12-gpu
 -
-  date: 2026-03-05
+  date: 2027-03-11
   info: Dense Linear Algebra (Part 2)
-  # travel: SIAM PP
-  # slides: 13-gpu
 #
 # ==================
 # Week 8
 #
 -
-  date: 2026-03-10
-  info: Cerebras (Part 1) by Dr. Luk Burchard
+  date: 2027-03-16
+  info: Cerebras (Part 1)
 -
-  date: 2026-03-12
-  info: Cerebras (Part 2) by Dr. Luk Burchard
-  hw: H3 due
+  date: 2027-03-18
+  info: Cerebras (Part 2)
 #
 # ==================
 # Week 9
 #
 -
-  date: 2026-03-17
-  info: Class Canceled
-  # slides: 14-densela
+  date: 2027-03-23
+  info: TBD
 -
-  date: 2026-03-19
+  date: 2027-03-25
   info: Clustering using Sparse Linear Algebra
-  # slides: 15-densela
 #
 # ==================
 # Week 10
 #
 -
-  date: 2026-03-24
+  date: 2027-04-06
   info: GPU and GPU Programming (Part 1)
-  # slides: 16-sparsela
 -
-  date: 2026-03-24
+  date: 2027-04-08
   info: GPU and GPU Programming (Part 2)
-  # slides: 17-sparsela
-  # hw: Project proposal due
-  hw: HW4 due
 #
 # ==================
 # Week 11
 #
 -
-  date: 2026-04-07
+  date: 2027-04-13
   info: High-Performance Computational Biology
-  # slides: 18-partition
 -
-  date: 2026-04-09
-  info: Guest Lecture by Professor Helen Xu (Georgia Tech)
-  # slides: 19-balance
+  date: 2027-04-15
+  info: Guest Lecture (TBD)
 #
 # ==================
 # Week 12
 #
 -
-  date: 2026-04-14
-  info: Partitioned Global Address Space and NVSHMEM  (Part 1)
+  date: 2027-04-20
+  info: Partitioned Global Address Space and NVSHMEM (Part 1)
 -
-  date: 2026-04-16
-  info: Partitioned Global Address Space and NVSHMEM  (Part 2)
-  hw: HW5 due
+  date: 2027-04-22
+  info: Partitioned Global Address Space and NVSHMEM (Part 2)
 #
 # ==================
 # Week 13
 #
 -
-  date: 2026-04-21
-  info: Guest Lecture by Professor Aditya Devarakonda (Wake Forest University)
-  # slides: 20-fp
+  date: 2027-04-27
+  info: Guest Lecture (TBD)
 -
-  date: 2026-04-23
+  date: 2027-04-29
   info: Machine Learning (Part 1)
-  # slides: 21-graph
 #
 # ==================
 # Week 14
 #
 -
-  date: 2026-04-28
+  date: 2027-05-04
   info: Machine Learning (Part 2)
 -
-  date: 2026-04-30
-  info: Project Poster Session
-  hw: HW6 due
+  date: 2027-05-06
+  info: Final Project Presentations
 #
 # ==================
 # Week 15
 #
 -
-  date:  2026-05-05
-  info: Project Poster Session
+  date: 2027-05-11
+  info: Final Project Presentations

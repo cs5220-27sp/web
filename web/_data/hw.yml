@@ -1,40 +1,38 @@
+# Spring 2027 graded work, from the SP27 CS 5220 / CS 4230 syllabi.
+# Assignments are released on a Thursday and due two weeks later on a Thursday,
+# with a check-in after the first week. Exact dates are not set yet.
+# One possible Thursday-to-Thursday layout that avoids both breaks:
+#   HW1 01-28 -> 02-11 | HW2 02-18 -> 03-04 | HW3 03-11 -> 03-25
+#   HW4 04-08 -> 04-22 | HW5 04-22 -> 05-06
+# Replace "TBD" with a date (YYYY-MM-DD) and add "file: hwN.html" when a
+# write-up is ready. The Spring 2026 write-ups are still in web/hw/ for reuse:
+#   2026 hw1.md (matmul)        -> 2027 HW1
+#   2026 hw3.md (MPI particles) -> 2027 HW2
+#   2026 hw5.md (CUDA SpMM)     -> 2027 HW3
+#   2026 HW6 (NVSHMEM)          -> 2027 HW4
+#   2026 hw4.md (Cerebras)      -> 2027 HW5
+#   2026 hw0.md (Hello, Perlmutter) and hw2.md (OpenMP) have no 2027 counterpart in the syllabus.
 -
-  desc: "HW0: Hello, Perlmutter"
-  file: hw0.html
-  due: 2026-01-29
+  desc: "HW1: Serial Performance Tuning and Performance Modeling"
+  due: TBD
 -
-  desc: "HW1: Optimizing Matrix Multiply"
-  file: hw1.html
-  due: 2026-02-12
+  desc: "HW2: Distributed-Memory Parallelism with MPI"
+  due: TBD
 -
-  desc: "HW2: Parallel Particle Simulation using OpenMP"
-  file: hw2.html
-  due: 2026-02-26
+  desc: "Project: Proposal"
+  due: before spring break
 -
-  desc: "HW3: Parallel Particle Simulation using MPI"
-  file: hw3.html
-  due: 2026-03-12
-- 
-  desc: "HW4: Distributed Matrix Multiplication on WSE-2"
-  file: hw4.html
-  due: 2026-03-27
+  desc: "HW3: Single-GPU Programming with CUDA"
+  due: TBD
 -
-  desc: "Project: Project Proposal"
-  file: proj-proposal.html
-  due: 2026-03-27
+  desc: "HW4: Multi-GPU Programming with NVSHMEM"
+  due: TBD
 -
-  desc: "HW5: Parallel Sparse-Dense Matrix Multiply using CUDA"
-  file: hw5.html
-  due: 2026-04-17
+  desc: "HW5: Emerging Accelerators, Cerebras CS-3 (simulator) with CSL (required for CS 5220 only)"
+  due: TBD
 -
-  desc: "Project: Poster & Checkpoint"
-  # file: proj-proposal.html
-  due: 2026-04-29
--
-  desc: "HW6: Hello, NVSHMEM"
-  # file: proj3.html
-  due: 2026-05-01
+  desc: "Project: Presentations (final two lectures)"
+  due: 2027-05-06 and 2027-05-11
 -
   desc: "Project: Report"
-  # file: proj-proposal.html
-  due: 2026-05-13
+  due: during the final examination period

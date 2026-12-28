@@ -24,7 +24,7 @@ The goal is to implement a kernel that achieves a high throughput on all three s
 
 ## Setup ##
 
-Clone the [hw5 repo](https://github.com/cs5220-26sp/hw5) on Perlmutter to obtain the starter code. 
+Clone the [hw5 repo](https://github.com/cs5220-27sp/hw5) on Perlmutter to obtain the starter code. 
 
 The starter code contains the following things:
 

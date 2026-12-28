@@ -104,7 +104,7 @@ More information on the final report will be posted by March 13, 2026.
 
 ## Submission Details
 
-Please submit a single PDF on [Canvas](https://canvas.cornell.edu/courses/85162/assignments/912279) using the double-column ACM conference paper format (no other file types or formats will be accepted).
+Please submit a single PDF on Canvas using the double-column ACM conference paper format (no other file types or formats will be accepted).
 
 ---
 

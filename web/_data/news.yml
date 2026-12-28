@@ -1,22 +1,32 @@
 -
-  date: 2026-01-12
-  text: Welcome to CS 5220!
+  date: 2026-12-28
+  text: Welcome to CS 5220 / CS 4230, Spring 2027! This site is being updated for the new term.
 -
-  date: 2026-01-12
+  date: 2026-12-28
   text: |
     Unable to enroll? Check out the
     <a href="http://www.cs.cornell.edu/courseinfo/enrollment">CS waitlist
     info page</a>. For any other enrollment or waitlist question, please open a <a href="https://tdx.cornell.edu/TDClient/193/Portal/Home/">ticket</a>. I (instructor) don't manage the enrollment and waitlist directly.
--
-  date: 2026-01-13
-  text: |
-    To the best of my understanding, only CS MEng students can enroll directly. If you are not a CS MEng student (e.g., PhD, undergraduate, or non-CS MEng), you need to add yourself to the waitlist. If you cannot, please open a <a href="https://tdx.cornell.edu/TDClient/193/Portal/Home/">ticket</a>.
--
-  date: 2026-01-13
-  text: |
-    If you are an undergraduate or non-CS major, you may enroll in the class as long as you meet the prerequisites. Once your relevant <a href="https://registrar.cornell.edu/calendars-exams/academic-calendar">add period begins</a>, you can add yourself to the <b>waitlist</b>. Priority is given to CS majors in the following order: graduate, senior, junior, sophomore, and freshman, followed by other majors in the same order. The cap is 160, so I expect everyone who wants to enroll to be able to do so.
--
-  date: 2026-01-13
-  text: |
-    I'm <b>not</b> responsible for distributing PINs; this is handled by the Registrar’s Office, so please do not email me to request one. PINs will be sent starting Thursday, January 15, on a rotating basis each weekday, and <b>expire after 24 hours</b>.
 
+# --- Spring 2026 news, kept for reference ---
+# -
+#   date: 2026-01-12
+#   text: Welcome to CS 5220!
+# -
+#   date: 2026-01-12
+#   text: |
+#     Unable to enroll? Check out the
+#     <a href="http://www.cs.cornell.edu/courseinfo/enrollment">CS waitlist
+#     info page</a>. For any other enrollment or waitlist question, please open a <a href="https://tdx.cornell.edu/TDClient/193/Portal/Home/">ticket</a>. I (instructor) don't manage the enrollment and waitlist directly.
+# -
+#   date: 2026-01-13
+#   text: |
+#     To the best of my understanding, only CS MEng students can enroll directly. If you are not a CS MEng student (e.g., PhD, undergraduate, or non-CS MEng), you need to add yourself to the waitlist. If you cannot, please open a <a href="https://tdx.cornell.edu/TDClient/193/Portal/Home/">ticket</a>.
+# -
+#   date: 2026-01-13
+#   text: |
+#     If you are an undergraduate or non-CS major, you may enroll in the class as long as you meet the prerequisites. Once your relevant <a href="https://registrar.cornell.edu/calendars-exams/academic-calendar">add period begins</a>, you can add yourself to the <b>waitlist</b>. Priority is given to CS majors in the following order: graduate, senior, junior, sophomore, and freshman, followed by other majors in the same order. The cap is 160, so I expect everyone who wants to enroll to be able to do so.
+# -
+#   date: 2026-01-13
+#   text: |
+#     I'm <b>not</b> responsible for distributing PINs; this is handled by the Registrar’s Office, so please do not email me to request one. PINs will be sent starting Thursday, January 15, on a rotating basis each weekday, and <b>expire after 24 hours</b>.

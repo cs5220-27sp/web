@@ -2,7 +2,7 @@
   <div class="row">
     <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
     <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-      <h1 class="media-heading">CS 5220</h1>
+      <h1 class="media-heading">CS 5220 / CS 4230</h1>
       <h2>Applied High-Performance and Parallel Computing</h2>
     </div>
     </div>
@@ -13,7 +13,7 @@
       <p>
         Location: {{ logistics.location }}<br/>
         Lecture: {{ logistics.time }}<br/>
-        Discussion: <a href="{{ logistics.discussion }}">Ed Discussion</a><br/>
+        {% if logistics.discussion %}Discussion: <a href="{{ logistics.discussion }}">Ed Discussion</a><br/>{% endif %}
         Course material: <a href="{{ logistics.github }}">GitHub</a>
       </p>
     </div>

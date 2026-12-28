@@ -1,12 +1,12 @@
 ---
-title: Schedule
+title: Schedule (Tentative)
 layout: main
 ---
 
-<p>
-  This schedule should be considered tentative and subject to change,
-  at least until it actually takes place!
-</p>
+<div class="alert alert-warning">
+  <strong>Tentative schedule.</strong> Lecture topics, guest lectures, quiz dates, and
+  assignment dates for Spring 2027 are not final and are subject to change.
+</div>
 
 <div class="table-responsive">
   <table class="table table-striped">
@@ -29,7 +29,7 @@ layout: main
     {% for lec in site.data.lectures %}
     <tr{% if lec.break %} class="info"{% endif %}{% if lec.travel %} class="warning"{% endif %}>
       {% assign day = lec.date | date: "%a" %}
-      <th>{% if day == "Tue" %}{{ lec.date | date: "%U" | plus: -2 }}{% endif %}</th>
+      <th>{% if day == "Tue" %}{{ lec.date | date: "%U" | plus: -3 }}{% endif %}</th>
       <td>{{ day }},</td>
       <td>{{ lec.date | date: "%b %d" }}</td>      
       {% if lec.break %}

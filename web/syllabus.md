@@ -5,10 +5,11 @@ layout:     main
 
 ## Logistics
 
-CS 5220, {{ site.data.logistics.semester }}: Applied High-Performance and Parallel Computing
+CS 5220 / CS 4230, {{ site.data.logistics.semester }}: Applied High-Performance and Parallel Computing
 
 Lecture Time: {{ site.data.logistics.time }}  
-Lecture Location: {{ site.data.logistics.location }}
+Lecture Location: {{ site.data.logistics.location }}  
+Credits: {{ site.data.logistics.credits }}
 
 {% assign prof = site.data.logistics.prof -%}
 Prof: [{{ prof.name }}]({{ prof.url }})  
@@ -41,78 +42,109 @@ Office hours:
 
 {% endfor %}
 
-### Welcome to CS 5220!
+CS 5220 co-meets with CS 4230. The two courses share all lectures, readings, and course infrastructure, and differ only in the required graded work described below. Students may not receive credit for both CS 4230 and CS 5220.
 
-I'm excited to kick off another semester of CS 5220! 
+### Welcome to CS 5220 / CS 4230!
+
+I'm excited to kick off another semester of this class, and the first one in which CS 5220 co-meets with the new undergraduate course CS 4230!
 
 The first two weeks of lectures provide the foundation for the course, covering performance basics and an overview of computer architecture and memory hierarchy. If you are not yet enrolled but plan to be, you are welcome to attend as long as seating is available.
 
-Late enrollment after the first three weeks may be possible, but please note that deadlines, late penalties, and slip days are **not** affected by late enrollment. For example, if you enroll late and miss the HW1 deadline, **no extension will be granted**; however, according to course policy, the **lowest coding homework score will be dropped** at the end of the semester, so missing HW1 will not automatically affect your grade.
+Late enrollment after the first three weeks may be possible, but please note that deadlines, late penalties, and slip days are **not** affected by late enrollment.
 
-Please read the syllabus carefully to familiarize yourself with course policies and expectations. If you have any questions, feel free to post on [EdDiscussion][Ed], either publicly or privately. I look forward to a great semester and seeing all of you in class!
+Please read the syllabus carefully to familiarize yourself with course policies and expectations. If you have any questions, feel free to post on Ed Discussion, either publicly or privately. I look forward to a great semester and seeing all of you in class!
 
 ## Course Description
 
 **Please note that the syllabus will continue to be updated until the beginning of the classes.**
 
-CS 5220 is an introduction to performance tuning and parallelization, particularly for scientific codes. Topics include:
+CS 5220 / CS 4230 is an introduction to performance tuning and parallelization, particularly for scientific and data-intensive codes. Topics include:
 
 - Single-processor architecture, caches, and serial performance tuning
+- Performance modeling and analysis: arithmetic intensity, the Roofline model, strong and weak scaling, Amdahl and Gustafson
 - Basics of parallel machine organization
-- Distributed memory programming with MPI
-- Shared memory programming with OpenMP
-- GPU programming with CUDA
-- Cerebras programming with CSL
+- Shared-memory programming with OpenMP
+- Distributed-memory programming with MPI
+- Single-GPU programming with CUDA
+- Multi-GPU programming with NVSHMEM
+- Programming emerging accelerators: Cerebras CS-3 (simulator) with CSL
 - Parallel patterns: data partitioning, synchronization, and load balancing
 - Parallel numerical algorithms
 - Parallel graph algorithms
 - Parallel algorithms in science and engineering
 
-Students should be able to read and write serial programs written in C++ or related language and be familiar with computer architecture (e.g., CS3410 at Cornell). Because our examples will be drawn primarily from engineering and scientific computations, some prior exposure to numerical methods is useful, though not necessary.
+Students should be able to read and write serial programs in C++ or a related language and should be familiar with computer architecture at the level of CS 3410. Because examples are drawn primarily from engineering and scientific computation, some prior exposure to numerical methods is useful but not required.
 
-Prior exposure to parallel programming is not required, and non-CS students from fields involving simulation and data-intensive applications are particularly welcome!
+Prior exposure to parallel programming is not required, and students from fields involving simulation and data-intensive applications are particularly welcome!
 
-### Course work
+### Prerequisites
 
-The course work consists of:
+CS 3410 or equivalent background in computer architecture; ability to read and write serial programs in C or C++.
 
-- *Lecture*: Participation is not mandatory but is highly encouraged. The slides will be posted before class and updated afterward as needed.
-- *Homework*: Coding homework assignments require students to parallelize code, tune performance, and conduct performance experiments and analysis using different programming models. Each assignment is expected to take more than one day of work; students are strongly encouraged not to start the day before the deadline. You will have two weeks for each coding assignment. Homework is completed individually (see Collaboration below). The assignments are typically posted on Thursday and are due two weeks later on Thursday, with a check-in submission deadline after the first week for full credit.
-- *Final Projects*: In addition to the assigned projects, students will complete a significant final project of their choice. We will suggest final projects, or students may propose their own. Group projects are encouraged. Final project proposals are due before spring break, and groups are expected to make steady progress in April and early May. The last two lectures are reserved for project presentations, and the final project report is due during the finals period instead of a final exam.
+### Learning Outcomes
 
-### Text
+By the end of the course, students will be able to:
 
-The class will be taught using lecture slides, which will be posted as the class progresses.
+- Analyze the performance of a serial or parallel program by measuring runtime, identifying bottlenecks, and relating observed behavior to the underlying architecture and memory hierarchy.
+- Apply performance models, including the Roofline model and strong and weak scaling analysis, to predict achievable performance and to determine whether a kernel is compute-bound or memory-bound.
+- Implement parallel solutions to scientific and data-intensive problems using distributed-memory, single-GPU, and multi-GPU programming models.
+- Evaluate design trade-offs in data partitioning, synchronization, and load balancing, and justify an implementation choice using empirical scaling results.
+- Students in CS 5220 **additionally** complete HW5, programming emerging accelerators: Cerebras CS-3 (simulator) with CSL.
+
+## Course Structure and Requirements
+
+The course meets twice weekly for 75 minutes. Attendance is not mandatory but is strongly encouraged; slides are posted before class and updated afterward as needed. There is no textbook.
+
+### Programming Assignments
+
+Five programming assignments are released over the course of the semester. Each requires students to parallelize and tune real code, run performance experiments on NERSC Perlmutter or the Delta system at NCSA, and write a short report analyzing the results.
+
+- **HW1**: Serial performance tuning and performance modeling: profiling, cache blocking, and vectorization of a dense kernel, with a Roofline analysis of the tuned code.
+- **HW2**: Distributed-memory parallelism with MPI.
+- **HW3**: Single-GPU programming with CUDA.
+- **HW4**: Multi-GPU programming with NVSHMEM.
+- **HW5**: Emerging accelerators: Cerebras CS-3 (simulator) programming with CSL.
+
+Every assignment report includes a performance-analysis component: students are expected to state the expected bottleneck, support it with a model such as Roofline or a scaling argument, and compare that expectation against the measured results. Each assignment is released on a Thursday and is due two weeks later on a Thursday, with a check-in submission after the first week required for full credit. Each assignment is expected to require substantially more than one day of work; students are strongly discouraged from beginning the day before the deadline. Assignments are completed individually (see Collaboration below).
+
+- **CS 5220 requirement:** students enrolled in CS 5220 must complete all five programming assignments. All five count toward the final grade.
+- **CS 4230 requirement:** students enrolled in CS 4230 must complete four of the five programming assignments. HW5 is not required for CS 4230 and does not count toward the CS 4230 final grade. Students who wish to attempt it are welcome to do so.
+
+### In-Class Quizzes
+
+Short on-paper quizzes are given in class, announced on the course website at least 1 week ahead of time: **6 for CS 5220 and 4 for CS 4230**. Each quiz is closed-book, takes roughly 15-20 minutes, and covers material from the preceding lectures. Quizzes are the mechanism by which lecture material that has no associated programming assignment is assessed.
+
+Quizzes are graded. There are no makeup quizzes.
+
+Quizzes are common to CS 5220 and CS 4230. Questions are identical, and the two courses are graded separately.
+
+### Final Project
+
+In place of a final examination, all students complete a semester-long final project on a topic of their choosing. The instructor will suggest projects, and students may also propose their own. Group projects are encouraged.
+
+Project milestones:
+
+- Project proposal, due before spring break.
+- Project presentation during the final two lectures of the semester.
+- Final project report, due during the final examination period.
+
+Every project must include an implementation, a performance evaluation on Perlmutter, Delta, or comparable hardware, and a written report describing the design and the measured results.
+
+The final project requirements are identical for CS 4230 and CS 5220. Projects are proposed, carried out, and graded to the same standard in both courses, and students from the two courses may form joint project groups.
 
 ### Course Technology
 
-This spring, we will distribute code via Git repositories and recommend using Git for code development and submissions, though this is not strictly required.  The assignment submissions and grading will generally be managed through Canvas. For discussion, we will use [Ed Discussion][Ed] which you can also access through the course Canvas site.
-
-<!-- canvas:  -->
+This spring, we will distribute code via Git repositories and recommend using Git for code development and submissions, though this is not strictly required.  The assignment submissions and grading will generally be managed through Canvas. For discussion, we will use Ed Discussion which you can also access through the course Canvas site.
 
 ## Course Policies
 
 ### Grading
 
-Graded work will be weighted as follows:
+Grading details will be posted before the start of classes.
 
-<!-- - Class participation: 10% -->
-- Assignments: 68% (The lowest grade amongst the coding assignments will be dropped)
-- Final Project: 30%
-- Course evaluations and surveys: 2%
-
-Your participation makes the class more interesting and useful
-for all of us. There are several ways to participate:
-
-- Coming to class and engaging with the material and each other
-- Actively engaging and answering questions on [Ed Discussion][Ed]
-- Helping correct and clarify class notes and assignments
-
-It is also important for us to receive your feedback on how the class is going, both to improve the class this semester and to enhance it for future semesters. I will request non-anonymous comments around the midterm, and at the end of the semester, we will check with the college to see who has completed the course evaluation surveys (though we cannot determine whether your feedback is useful). Participation in these feedback activities counts toward your grade.
+There is no final examination. The final project report is due during the final examination period, and project presentations are held during the final two lectures of the semester.
 
 ### Slip Days and Late Policy
-
-<!-- You may use up to **6 slip days total over the semester**, with **at most 2 slip days applied to any single assignment**. For each day an assignment is submitted past its due date (and after any available slip days are used), a **late penalty of 1.5% of the assignment’s total value per day** will be applied. **NO credit will be given for submissions more than 7 days past the due date**, regardless of available slip days. -->
 
 You may use up to **6 slip days total**, with **at most 2 per assignment**.  
 
@@ -120,11 +152,11 @@ A submission late by even **1 second counts as 1 late day**.
 
 For each late day, either one slip day is used or a **1.5% late penalty** is applied if no slip days are available or if the submission is more than 2 days late.
 
-You cannot turn in work **more than 7 days late**; doing so will result in a **0** on the assignment. The lowest grade amongst the coding assignments will be dropped.
+You cannot turn in work **more than 7 days late**; doing so will result in a **0** on the assignment.
 
 ### Exception (Strict Deadlines)
 
-The late policy and slip days **do not apply** to the **Final Project Poster** and **Final Project Report**. Deadlines for these deliverables are **strict**. 
+The late policy and slip days **do not apply** to **in-class quizzes**, the **Final Project Presentation**, or the **Final Project Report**. Deadlines for these are **strict**. 
 
 ### Extension Policy
 
@@ -204,13 +236,13 @@ Generative AI tools (e.g., ChatGPT, GitHub Copilot) may be used **selectively an
 - Plagiarism or misrepresentation of authorship is a violation of the Academic Integrity Policy.
 - Proper disclosure and citation are required for any ideas or guidance obtained from AI tool(s) in the assignment or final report.
 
-### Perlmutter (Course Cluster)
+### Course Clusters: Perlmutter and Delta
 
-**NERSC Perlmutter** is the primary machine on which homework performance will be graded. Use of Perlmutter is **strictly limited to course-related assignments and the final project**. Any use of Perlmutter for other courses, personal projects, or unrelated research work constitutes a **violation of the Cornell Academic Integrity Policy** and will be addressed accordingly.
+**NERSC Perlmutter** and the **Delta system at NCSA** are the machines on which assignment performance is graded; the assignment handout states which machine to use. Use of these systems is **strictly limited to work for this course**. Any use for other courses, personal projects, or unrelated research constitutes a **violation of the Cornell Academic Integrity Policy** and will be addressed accordingly.
 
-Be aware that Perlmutter may be unavailable for **24–48 hours every 2–3 weeks** due to planned maintenance. You must plan accordingly and **not wait until the last minute** to start your homework. **NO extensions will be granted for planned Perlmutter outages.** You are expected to regularly check Perlmutter’s status and planned outages (see link on the course site).
+Be aware that Perlmutter may be unavailable for **24–48 hours every 2–3 weeks** due to planned maintenance. You must plan accordingly and **not wait until the last minute** to start your homework. **NO extensions will be granted for planned outages.** You are expected to regularly check the machine status and outage schedule (see link on the course site).
 
-For **unplanned Perlmutter outages**, the course staff will consider extensions based on  
+For **unplanned outages**, the course staff will consider extensions based on  
 (a) **when** the outage occurs and  
 (b) **how long** it lasts.
 
@@ -252,8 +284,6 @@ For more information, see Cornell's [Code of Academic Integrity][coai].
 In the event of a major campus emergency, course requirements, deadlines, and
 grading percentages are subject to changes that may be necessitated by a
 revised semester calendar or other circumstances. Any such announcements will
-be posted to [Ed Discussion][Ed] and [the course home page](index.html).
+be posted to Ed Discussion and [the course home page](index.html).
 
-[Ed]: {{ site.data.logistics.discussion }}
-[canvas]: https://canvas.cornell.edu/courses/85162/assignments/syllabus
 [coai]: https://deanoffaculty.cornell.edu/faculty-and-academic-affairs/academic-integrity/code-of-academic-integrity/
