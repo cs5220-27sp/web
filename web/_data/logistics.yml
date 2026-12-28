@@ -5,7 +5,7 @@ semester: Spring 2027
 # canvas: https://canvas.cornell.edu/courses/XXXXX
 credits: "CS 5220: 4 credits; CS 4230: 3 credits"  # from the SP27 class roster
 github: https://www.github.com/cs5220-27sp/
-location: TBA  # not yet listed on the SP27 class roster (2026: Kimball Hall B11)
+location: Kimball Hall B11
 time: TR 10:10-11:25  # from the SP27 class roster
 
 prof:
@@ -15,7 +15,7 @@ prof:
   # phone: 607-255-5395
   office: Gates Hall 437
   oh:
-    - when: "Tu 4:00-5:00 437 Gates Hall"
+    - when: "TBD"  # 2026: Tu 4:00-5:00 437 Gates Hall
 
 # Spring 2027 staff. "role" defaults to TA. Add "url", "email" and "oh" (see the commented
 # Spring 2026 entries below for the format) when they are known; missing fields are not shown.
